@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order - Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<header>
+    <div class="navbar">
+        <div class="logo">Food<span class="fork">🍴</span></div>
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="foods.html">Foods</a></li>
+                <li><a href="order.html" class="active">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <!-- <li>
+                    <a href="cart.html">
+                        <span class="cart-icon">🛒</span>
+                        <span class="badge">4</span>
+                    </a>
+                </li> -->
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Order Table -->
+<section class="order-section">
+    <h2>Fill this form to confirm your order.</h2>
+    <table class="order-table">
+        <thead>
+            <tr>
+                <th>S.N.</th>
+                <th>Food</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td><img src="https://wallpapers.com/images/featured/plano-de-fundo-de-pizza-5y42f5kd51rbps2o.jpg" alt="Pizza" class="order-img"></td>
+                <td>Pizza</td>
+                <td>$ 8.00</td>
+                <td>1</td>
+                <td>$ 8.00</td>
+                <td><button class="remove-btn">✖</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><img src="https://c4.wallpaperflare.com/wallpaper/624/438/325/sandwich-4k-theme-background-images-wallpaper-preview.jpg" alt="Sandwich" class="order-img"></td>
+                <td>Sandwich</td>
+                <td>$ 8.00</td>
+                <td>1</td>
+                <td>$ 8.00</td>
+                <td><button class="remove-btn">✖</button></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td><img src="https://images6.alphacoders.com/831/831475.jpg" alt="Burger" class="order-img"></td>
+                <td>Burger</td>
+                <td>$ 8.00</td>
+                <td>1</td>
+                <td>$ 8.00</td>
+                <td><button class="remove-btn">✖</button></td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="5"></td>
+                <td><strong>$24.00</strong></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- Delivery Form -->
+<section class="delivery-form">
+    <h3>Delivery Details</h3>
+    <form>
+        <label>Full Name</label><br>
+        <input type="text" name="fullname" required><br><br>
+
+        <label>Phone Number</label><br>
+        <input type="tel" name="phone" required><br><br>
+
+        <label>Address</label><br>
+        <textarea name="address" rows="3" required></textarea><br><br>
+
+        <button type="submit" class="cart-btn">Place Order</button>
+    </form>
+</section>
+
+</body>
+</html>

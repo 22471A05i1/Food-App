@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - Food Delivery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="navbar">
+      <div class="logo">Food<span class="fork">🍴</span></div>
+      <nav>
+        <ul>
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="foods.html">Foods</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="active">Login</a></li>
+          <!-- <li>
+            <a href="cart.html">
+              <span class="cart-icon">🛒</span>
+              <span class="badge">4</span>
+            </a>
+          </li> -->
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Login Section -->
+  <section class="login-section">
+    <h2 class="login-title">Login</h2>
+    <div class="login-card">
+      <form>
+        <label for="email"><strong>Email</strong></label>
+        <input type="email" id="email" placeholder="Enter your email..." required />
+
+        <label for="password"><strong>Password</strong></label>
+        <input type="password" id="password" placeholder="Enter your password..." required />
+
+        <button type="submit" class="submit-btn">Login</button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>
